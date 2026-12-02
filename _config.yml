@@ -22,6 +22,8 @@ url: "https://tarikbenaddi.github.io" # the base hostname & protocol for your si
 icon: /assets/images/icon-512.png
 twitter_username: 
 github_username:  tarikbenaddi
+linkedin_url: "https://www.linkedin.com/in/tarikbenaddi/" # icon under the home bio; remove the value to hide it
+google_analytics: G-D88BRY126X # GA4 measurement ID, loaded only in production builds (GitHub Pages)
 
 # Build settings
 destination: _site

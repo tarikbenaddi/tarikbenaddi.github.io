@@ -7,7 +7,7 @@ published: true
 
 <div class='quote_header'>
     Research is what I'm doing when I don't know what I'm doing.<br>
-    <a href='https://en.wikipedia.org/wiki/Wernher_von_Braun' target='_blank'>Wernher von Braun — German writer</a>
+    <a href='https://en.wikipedia.org/wiki/Wernher_von_Braun' target='_blank'>Wernher von Braun — Aerospace engineer</a>
 </div>
 
 
@@ -17,7 +17,7 @@ published: true
 <div class='bullet_entry_normal'>
     <li>Optical communications for satellites</li>
     <div class='bullet_details'>
-        R&D and various system engineering activities on optical links for satellite communications: system architecture and analysis, physical layer design (digital signal processing, digital communication, modem, FEC...)
+        R&D and various system engineering activities on optical links for satellite communications: system architecture and analysis, physical layer design (digital signal processing, digital communication, modem, FEC)
     </div>
 </div>
 
@@ -54,17 +54,17 @@ published: true
 
 ### PhD students
 <div class='bullet_entry_normal'>
-    <li>Advanced Communication schemes for satellite free space optical communications</li>
+    <li>Advanced communication schemes for satellite free space optical communications</li>
     <div class='bullet_details'>
-        PhD Student: "Open positon" (2026-2029)<br>
+        PhD student: open position (2026-2029)<br>
         Thales Alenia Space & French Space Agency (CNES)
     </div>
 </div>
 
 <div class='bullet_entry_normal'>
-    <li>Machine learning base solutions for M2M satellite communications</li>
+    <li>Machine learning-based solutions for M2M satellite communications</li>
     <div class='bullet_details'>
-        PhD Student: Gaston de Boni Rovella (2021-2024)<br>
+        PhD student: Gaston de Boni Rovella (2021-2024)<br>
         Thales Alenia Space & French Space Agency (CNES)
     </div>
 </div>
@@ -73,7 +73,7 @@ published: true
 <div class='bullet_entry_normal'>
     <li>CPM-IoT: Green satellite radio multiple access for IoT</li>
     <div class='bullet_details'>
-        PhD Student: Jerbi Anouar (2020-2023)<br>
+        PhD student: Anouar Jerbi (2020-2023)<br>
         Thales Alenia Space & Brest Métropole
     </div>
 </div>
@@ -83,7 +83,7 @@ published: true
     <li>SatOCoR: Cognitive Radio Schemes for Low Data Rate (IoT) Satellite Communications</li>
     <div class='bullet_details'>
         PhD student: Luciano Barros Cardoso da Silva (2016-2019)<br>
-        Brazilian Space Agency (INPE) funding
+        Brazilian National Institute for Space Research (INPE) funding
     </div>
 </div>
 
@@ -100,14 +100,14 @@ published: true
 <div class='bullet_entry_normal'>
     <li>RobustVideo: Optimization of real-time audio and video streams for a satellite link</li>
     <div class='bullet_details'>
-        Research engineer: Etienne Suquet, (2018-2019)<br>
-French Government Defense Agency (DGA)
+        Research engineer: Etienne Suquet (2018-2019)<br>
+        French Government Defense Agency (DGA)
     </div>
 </div>
 
 
 ### Graduate students
-<div class='bullet_entry'>
+<div class='bullet_entry_normal'>
     <li>I typically supervise 1–3 engineering/master’s final-year students each year on various engineering and R&D projects.</li>
 </div>
 

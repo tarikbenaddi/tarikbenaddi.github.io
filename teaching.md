@@ -2,6 +2,7 @@
 title: Teaching
 layout: page
 published: true
+page_class: teaching
 ---
 
 
@@ -11,7 +12,7 @@ published: true
 </div>
 
 
-### 2024-present (ISAE SUPAERO)
+### 2024-present (ISAE SUPAERO, ENSEEIHT)
 * Teaching master students classes on free space satellite optical communications
 
 
@@ -20,7 +21,7 @@ published: true
 * Supervising labs and workshops on: information theory, signal processing and digital communications
 
 
-### 2016-2020 (IMT Atlantique)
-* Teaching final year students in the engineering and post-graduate curiculum. Courses are in English and in French: digital communication, error correction codes, information theory, software defined radio, satellite communications
+### 2016-2020 (IMT Atlantique, ISAE SUPAERO)
+* Teaching final year students in the engineering and post-graduate curriculum. Courses are in English and in French: digital communication, error correction codes, information theory, software defined radio, satellite communications
 * Supervising labs and workshops on: information theory, signal processing and digital communications
-* Responsible for the two MOOCs in French: "Introduction to satellite communications" ([Coursera](https://fr.coursera.org/learn/satellite-communications])) and "Introduction aux communications par satellite" ([FUN - France Université Numérique](https://www.imt.fr/Item-portfolio/introduction-aux-communications-par-satellite/))
+* Responsible for the two MOOCs in French: "Introduction to satellite communications" ([Coursera](https://fr.coursera.org/learn/satellite-communications)) and "Introduction aux communications par satellite" ([FUN - France Université Numérique](https://www.imt.fr/Item-portfolio/introduction-aux-communications-par-satellite/))

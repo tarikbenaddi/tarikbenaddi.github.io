@@ -175,6 +175,26 @@ figcaption {
   margin-bottom: 2em;
 }
 
+// Teaching page: smaller section titles (page_class: teaching in teaching.md)
+.teaching h3 {
+  font-size: 1.15em;
+  margin: 1.75em auto .6em;
+}
+
+.teaching li {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+// Publication number, e.g. [J3], [C12], [P1] (publications.md)
+.pub_id {
+  color: $muted-text-color;
+  font-style: normal;
+  margin-right: .25em;
+}
+
 .bullet_entry_normal {
   font-size: 20px;
   font-style: normal;
@@ -187,34 +207,76 @@ figcaption {
   margin-left: 2.5em;
 }
 
-// timeline
+// timeline (_layouts/experience.html, data in experience.md)
+// Columns: logo 0-92px, date 100-200px, line at 220px, cards from 250px.
+$timeline-line: rgba($text-color, .18);
+$timeline-card: #29282e; // a shade lighter than the .post background
+
 .timeline {
   position: relative;
   max-width: 900px;
-  margin: 0 auto;
-  padding: 20px 0;
+  margin: 3em auto 1em;
+  padding-top: 70px; // room for the "Present" label
 }
 
 .timeline::before {
+  // segment from the bottom of the PRESENT label (26px tall) to the first dot (35px into the item)
   content: '';
   position: absolute;
-  top: 0;
-  bottom: 0;
+  top: 26px;
+  height: calc(70px + 35px - 26px);
   left: 220px;
-  width: 2px;
-  background: #ccc;
+  width: 1px;
+  background: $timeline-line;
+}
+
+.timeline-item::before {
+  // segment from this dot to the next one; none after the last dot
+  content: '';
+  position: absolute;
+  top: 35px;
+  bottom: calc(-2.25em - 35px);
+  left: 220px;
+  width: 1px;
+  background: $timeline-line;
+}
+
+.timeline-item:last-child::before {
+  display: none;
+}
+
+.timeline-present {
+  position: absolute;
+  top: 0;
+  left: 220.5px;
+  transform: translateX(-50%);
+  padding: 2px 12px;
+  border: 1px solid $timeline-line;
+  border-radius: 999px;
+  background: #232227;
+  color: $muted-text-color;
+  font-size: .7em;
+  line-height: 20px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
 }
 
 .timeline-item {
   position: relative;
-  margin-bottom: 50px;
+  margin-bottom: 2.25em;
 }
 
 .timeline-logo {
+  // Same white tile for every logo, left of the date
   position: absolute;
   left: 0;
-  top: -10px;
-  width: 110px;
+  top: 3px;
+  width: 92px;
+  height: 64px;
+  box-sizing: border-box;
+  padding: 7px;
+  background: #ffffff;
+  border-radius: 6px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -228,99 +290,66 @@ figcaption {
 
 .timeline-point {
   position: absolute;
-  left: 213px;
+  left: 215px;
   top: 30px;
-  width: 16px;
-  height: 16px;
+  width: 11px;
+  height: 11px;
+  box-sizing: border-box;
   border-radius: 50%;
-  background: #fff;
-  border: 2px solid #ccc;
+  border: 1px solid $muted-text-color;
+  background: #232227;
+}
+
+.timeline-current .timeline-point {
+  background: $text-color;
+  border-color: $text-color;
 }
 
 .timeline-date {
   position: absolute;
-  left: 90px;
-  top: 28px;
-  width: 110px;
+  left: 100px;
+  top: 22px;
+  width: 100px;
   text-align: right;
-  font-weight: bold;
+  color: $muted-text-color;
+  font-size: .8em;
+  line-height: 1.4;
 }
 
 .timeline-content {
   margin-left: 250px;
-  background: #534747;
-  padding: 20px;
-  border-radius: 10px;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-  overflow: hidden;
+  padding: 18px 22px 18px;
+  background: $timeline-card;
+  border: 1px solid rgba($text-color, .07);
+  border-radius: 8px;
+  transition: border-color .2s ease;
 }
 
-.timeline-personal-image {
-  float: right;
-  width: 150px;
-  height: auto;
-  margin-left: 20px;
-  margin-bottom: 1px;
-  background: #ffffff;
-  border-radius: 10px;
-}
-
-.timeline-personal-image img {
-  width:150px;
-  height: auto;
-  object-fit: cover;
-  border-radius: 10px;
+.timeline-content:hover {
+  border-color: rgba($text-color, .2);
 }
 
 .timeline-content h3 {
-  margin-top: 0;
+  margin: 0;
+  font-size: 1.05em;
+  font-weight: normal;
+  line-height: 1.35;
 }
 
 .timeline-content h4 {
-  margin-top: 5px;
-  color: #a49b9b;
-  font-size: 20px;
+  margin: .15em 0 0;
+  color: $muted-text-color;
+  font-size: .8em;
+  font-weight: normal;
 }
 
-.timeline-content p {
-  margin-top: 10px;
-}
-
-.timeline {
-  position: relative;
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 20px 0;
-}
-
-.timeline::before {
-  content: '';
-  position: absolute;
-  top: 30px; /* Adjusted to make room for "Present" */
-  bottom: 0;
-  left: 220px;
-  width: 2px;
-  background: #534747;
-}
-
-.timeline-present {
-  position: absolute;
-  top: 0;
-  left: 220px;
-  transform: translateX(-50%);
-  background-color: #534747;
-  padding: 5px 10px;
-  font-weight: bold;
-  z-index: 1;
-  border-radius: 10px;
-}
-.timeline-content a {
-  color: #0066cc; /* Or any color you prefer */
-  text-decoration: none;
-}
-
-.timeline-content a:hover {
-  text-decoration: underline;
+.post .timeline-desc p {
+  margin: .7em 0 0;
+  font-size: .76em;
+  line-height: 1.6;
+  text-indent: 0;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 
 .mypic {
@@ -332,4 +361,60 @@ figcaption {
   float: left;
   shape-outside: circle();
   margin-right: 30px;
+}
+
+// Home page bio text (in _layouts/home.html)
+.bio {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+// Content links on every page (home bio, pages, posts): blue, no underline,
+// underline on hover. Menu, footer and blog list keep the theme style.
+.home a,
+.post .post-content a {
+  color: $link-color;
+  text-decoration: none;
+}
+
+.home a:hover,
+.home a:focus,
+.post .post-content a:hover,
+.post .post-content a:focus {
+  background: none;
+  text-decoration: underline;
+}
+
+// Profile icon(s) under the home bio (_layouts/home.html, linkedin_url in _config.yml)
+.home .social {
+  clear: both;
+  margin-top: 2.5em;
+  text-align: center;
+}
+
+.home .social a {
+  color: $muted-text-color;
+  display: inline-block;
+  transition: color .2s ease;
+}
+
+.home .social a:hover,
+.home .social a:focus {
+  color: $link-color;
+}
+
+.home .social svg {
+  display: block;
+}
+
+// Footnote markers: same blue, not bold
+.post .post-content a.footnote {
+  font-weight: normal;
+  border-color: rgba($link-color, .5);
+}
+
+.post .post-content a.footnote:hover,
+.post .post-content a.footnote:focus {
+  text-decoration: none;
+  border-color: $link-color;
 }

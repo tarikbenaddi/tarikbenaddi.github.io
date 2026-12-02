@@ -2,6 +2,7 @@ $brand-color:         #161718;
 $highlight:           lighten($brand-color, 35%);
 $text-color:          #D5D5D6;
 $muted-text-color:    #929294;
+$link-color:          #5b8bd0; // content links; darkest blue still readable on the background (4.5:1)
 $font-family:         "EB Garamond", Garamond, "Times New Roman", serif;
 
 $on-bigphone:         375px;
