@@ -77,7 +77,7 @@ published: true
     <li><span class='pub_id'>[P3]</span> Analog Compensation of the Polarization-Dependent Loss</li>
     <div class='bullet_details'>
         <u>T. Benaddi</u>, A. Lecointre, P. Potier<br>
-        France (TODO), Europe (TODO), USA (TODO), Canada (TODO)
+        France (FR3168094), Europe (EP4734400), USA (US20260121760)<!--, Canada (TODO)-->
     </div>
 </div>
 
